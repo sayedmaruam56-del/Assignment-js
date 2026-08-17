@@ -1,0 +1,146 @@
+/* ContactHub — custom styles (Tailwind utility classes are loaded via CDN in index.html) */
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Hide scrollbars on the favorites / emergency side panels while keeping them scrollable */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===================== NutriPlan visual refinements ===================== */
+#foodlog-section { padding-bottom: 40px; }
+#foodlog-today-section { background: #fff !important; border-color: #e2e8f0 !important; box-shadow: 0 2px 12px rgba(15, 23, 42, .04); }
+#foodlog-today-section .grid.grid-cols-1 > div { background: #fff !important; border: 1px solid #eef2f7; }
+#foodlog-today-section .text-sm.text-gray-500 { color: #64748b !important; }
+#foodlog-today-section .h-2\.5 { background: #dfe7f1 !important; }
+
+.np-food-empty { min-height: 250px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:30px 20px; color:#64748b; }
+.np-food-empty p { margin:0 0 8px; font-size:20px; font-weight:600; color:#334155; }
+.np-food-empty span { font-size:15px; margin-bottom:22px; }
+.np-food-actions { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.np-food-actions button { border:0; border-radius:10px; padding:12px 20px; color:#fff; font-size:16px; font-weight:600; cursor:pointer; }
+.np-browse-btn { background:#079b73; }
+.np-scan-btn { background:#2167e8; }
+.np-food-actions i { margin-right:8px; }
+
+.np-weekly-overview { background:#fff; border:2px solid #e2e8f0; border-radius:16px; padding:24px; margin-bottom:24px; }
+.np-weekly-title { display:flex; align-items:center; gap:10px; color:#0f172a; font-size:19px; font-weight:700; margin-bottom:24px; }
+.np-weekly-title i { color:#315de8; }
+.np-days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:8px; align-items:stretch; }
+.np-day { min-height:112px; border-radius:14px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; color:#64748b; }
+.np-day.active { background:#dceeff; }
+.np-day span { font-size:14px; }
+.np-day b { font-size:15px; color:#334155; }
+.np-day strong { font-size:17px; color:#94a3b8; margin-top:5px; }
+.np-day small { color:#cbd5e1; font-size:11px; }
+.np-weekly-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; border-top:1px solid #e5e7eb; margin-top:22px; padding-top:24px; }
+.np-weekly-stats > div { display:grid; grid-template-columns:48px 1fr; column-gap:12px; align-items:center; min-width:0; }
+.np-weekly-stats i { grid-row:span 2; width:48px; height:48px; border-radius:12px; display:flex; align-items:center; justify-content:center; background:#e7f8f5; color:#0c9f83; font-size:20px; }
+.np-weekly-stats > div:nth-child(2) i { background:#e8f0ff; color:#2d70df; }
+.np-weekly-stats > div:nth-child(3) i { background:#f0e9ff; color:#6d43d9; }
+.np-weekly-stats span { color:#94a3b8; font-size:14px; }
+.np-weekly-stats b { color:#0f172a; font-size:20px; }
+
+.np-logged-item { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:10px 0; border-bottom:1px solid #edf2f7; }
+.np-logged-main { display:flex; align-items:center; gap:14px; min-width:0; }
+.np-logged-image { width:62px; height:62px; border-radius:12px; object-fit:cover; background:#f8fafc; flex:0 0 62px; }
+.np-logged-info { min-width:0; }
+.np-logged-name { margin:0 0 4px; font-size:16px; font-weight:700; color:#17345f; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.np-logged-meta { margin:0; color:#94a3b8; font-size:13px; }
+.np-recipe-label { color:#5bb4bd !important; }
+.np-logged-time { margin:4px 0 0; color:#c1cad6; font-size:11px; }
+.np-logged-values { display:flex; align-items:center; gap:10px; color:#94a3b8; font-size:12px; white-space:nowrap; }
+.np-logged-values b { color:#11a39a; font-size:20px; }
+.np-logged-values small { margin-left:-8px; color:#94a3b8; }
+.np-delete-log { border:0; background:none; color:#d7a0ac; cursor:pointer; padding:5px; }
+
+.product-category-btn { border:0; border-radius:12px; padding:13px 22px; min-height:48px; display:inline-flex; align-items:center; gap:9px; color:#fff; font-size:16px; font-weight:700; white-space:nowrap; cursor:pointer; transition:transform .15s, filter .15s; }
+.product-category-btn:hover { transform:translateY(-1px); filter:brightness(.96); }
+.product-category-btn i { font-size:15px; }
+.np-cat-orange { background:#e77a13; }
+.np-cat-blue { background:#1786df; }
+.np-cat-purple { background:#9844d9; }
+.np-cat-cyan { background:#168fdf; }
+.np-cat-red { background:#dc4350; }
+.np-cat-green { background:#20a34a; }
+.np-product-empty { min-height:350px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#9db1ca; }
+.np-product-empty i { font-size:34px; color:#b5c9e2; margin-bottom:20px; }
+.np-product-empty p { margin:0; font-size:18px; font-weight:600; }
+.np-product-empty span { margin-top:8px; font-size:14px; }
+
+/* SweetAlert2 modals matching the supplied reference */
+.np-modal { border-radius:16px !important; padding:28px 30px !important; width:min(560px, calc(100vw - 32px)) !important; }
+.np-modal .swal2-title { color:#6385b5; font-size:34px; font-weight:500; }
+.np-modal .swal2-html-container { color:#87a0bf; font-size:17px; }
+.np-modal .swal2-icon { margin:4px auto 18px; }
+.np-modal .swal2-actions { gap:12px; }
+.np-modal .swal2-confirm, .np-modal .swal2-cancel { border-radius:8px !important; font-size:16px !important; font-weight:600 !important; padding:12px 22px !important; }
+.np-clear-modal .swal2-icon.swal2-warning { border-color:#efb268; color:#efb268; }
+.np-clear-confirm { background:#ea6b8e !important; }
+.np-clear-cancel { background:#83a3d8 !important; }
+.np-cleared-modal .swal2-icon.swal2-success { border-color:#86d69a; color:#86d69a; }
+.np-modal-text { margin:0 auto 8px; line-height:1.45; }
+.np-calories { color:#2aa6a2; font-size:18px; font-weight:700; margin:4px 0 0; }
+.np-meal-preview { display:flex; align-items:center; gap:14px; text-align:left; margin-bottom:22px; }
+.np-meal-preview img { width:72px; height:72px; border-radius:10px; object-fit:cover; }
+.np-meal-preview h4 { margin:0; color:#6888b4; font-size:20px; font-weight:600; }
+.np-serving-label { text-align:left; color:#6f8fb7; font-size:16px; font-weight:600; margin-bottom:10px; }
+.np-serving-control { display:flex; align-items:center; justify-content:center; gap:0; margin-bottom:24px; }
+.np-serving-control button, .np-serving-control span { width:62px; height:48px; display:flex; align-items:center; justify-content:center; border:1px solid #e4eaf2; background:#fff; color:#6f8fb7; font-size:22px; }
+.np-serving-control button { cursor:pointer; }
+.np-serving-control span { font-weight:700; color:#5579a9; }
+.np-estimated { color:#9ab0ca; text-align:left; font-size:14px; margin:0 0 10px; }
+.np-nutrition-row { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.np-nutrition-row div { display:flex; flex-direction:column; gap:3px; text-align:center; }
+.np-nutrition-row b { color:#3b82e8; font-size:20px; }
+.np-nutrition-row span { color:#9db1ca; font-size:12px; }
+.np-log-confirm { background:#2b7ce8 !important; }
+.np-log-cancel { color:#6689b7 !important; background:transparent !important; }
+
+@media (max-width: 800px) {
+  .np-days { gap:3px; }
+  .np-weekly-stats { grid-template-columns:1fr; }
+  .np-logged-item { align-items:flex-start; flex-direction:column; }
+  .np-logged-values { width:100%; justify-content:flex-end; }
+  .np-nutrition-row { grid-template-columns:repeat(2,1fr); }
+}
+
+/* Keep the original Nutri-Score button colors while making the selected filter clear. */
+.nutri-score-filter { border: 1px solid transparent; }
+.nutri-score-filter[data-grade=""] { border-color: #10b981; }
+.nutri-score-filter.is-selected { transform: translateY(-1px); box-shadow: 0 0 0 2px rgba(59,130,246,.18); }
+
+
+/* Requested logic-only interaction states; original visual design remains unchanged. */
+.area-filter.is-active { background:#059669 !important; color:#fff !important; }
+#recipes-grid.np-list-view .np-recipe-list-card { display:flex; flex-direction:row; min-height:150px; }
+#recipes-grid.np-list-view .np-recipe-list-card .recipe-card-image-wrap { width:220px; height:150px; flex:0 0 220px; }
+#recipes-grid.np-list-view .np-recipe-list-card .recipe-card-body { flex:1; display:flex; flex-direction:column; justify-content:center; padding:18px 22px; }
+#recipes-grid.np-list-view .np-recipe-list-card .recipe-card-description { max-width:760px; }
+#recipes-grid.np-list-view .np-recipe-list-card .recipe-card-meta { max-width:760px; }
+.np-product-loading { min-height:350px; display:flex; align-items:center; justify-content:center; }
+.np-spinner { width:52px; height:52px; border:5px solid #dbeafe; border-top-color:#60a5fa; border-radius:50%; animation:npSpin .8s linear infinite; }
+.np-product-empty-spinner { width:58px; height:58px; display:flex; align-items:center; justify-content:center; margin-bottom:16px; }
+.np-product-empty-spinner i { animation:npFloat 1.2s ease-in-out infinite; }
+@keyframes npSpin { to { transform:rotate(360deg); } }
+@keyframes npFloat { 0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)} }
+.nutri-score-filter { cursor:pointer; }
+.nutri-score-filter:hover { filter:brightness(.94); }
+.nutri-score-filter.is-selected { filter:brightness(.92); box-shadow:0 0 0 2px rgba(71,85,105,.55); transform:translateY(-1px); }
+@media (max-width:1000px){#recipes-grid.np-list-view{grid-template-columns:1fr !important}}
+@media (max-width:800px){#recipes-grid.np-list-view .np-recipe-list-card{flex-direction:column}#recipes-grid.np-list-view .np-recipe-list-card .recipe-card-image-wrap{width:100%;height:220px;flex-basis:220px}}
+
+.np-success-loader { display:flex; justify-content:center; align-items:center; min-height:90px; }
+.np-success-ring { width:72px; height:72px; border:6px solid #e8f7e8; border-top-color:#86d69a; border-right-color:#86d69a; border-radius:50%; animation:npSpin 1s linear infinite; }
+.np-success-title { margin:10px 0 0; color:#6385b5; font-size:26px; font-weight:500; }
